@@ -33,13 +33,17 @@ Se verificó que las frecuencias absolutas suman 280 y las relativas 1.0. La fre
 
 ## 2. Barras de días
 
-![Barras de días por región](figuras/barras_dias_region.png)
+<p align="center">
+  <img src="figuras/barras_dias_region.png" width="250">
+</p>
 
 *Figura 1. Distribución de días registrados por región.*
 
 La Sierra concentra 168 registros (60 %) y la Costa 112 (40 %). Esta diferencia se debe a que la Sierra cuenta con tres sucursales y la Costa con dos. El gráfico presenta un título descriptivo, unidades y una escala desde cero.
 
-![Barras de días por sucursal](figuras/barras_dias_sucursal.png)
+<p align="center">
+  <img src="figuras/barras_dias_sucursal.png" width="250">
+</p>
 
 *Figura 2. Distribución de días registrados por sucursal.*
 
@@ -60,13 +64,17 @@ La Sierra presenta más días registrados y un mayor volumen acumulado de ventas
 
 ## 4. Barras de volumen
 
-![Barras de volumen por región](figuras/barras_volumen_region.png)
+<p align="center">
+  <img src="figuras/barras_volumen_region.png" width="250">
+</p>
 
 *Figura 3. Volumen total de ventas por región expresado en dólares.*
 
 La Sierra alcanza ventas de 266792 USD, mientras que la Costa registra 247784 USD. Aunque la Sierra tiene un mayor volumen acumulado, la diferencia es relativamente pequeña considerando que posee una sucursal adicional.
 
-![Barras de volumen por sucursal](figuras/barras_volumen_sucursal.png)
+<p align="center">
+  <img src="figuras/barras_volumen_sucursal.png" width="250">
+</p>
 
 *Figura 4. Volumen total de ventas por sucursal expresado en dólares.*
 
@@ -76,7 +84,9 @@ Guayaquil Centro presenta el mayor volumen, con 130917 USD, mientras que Cuenca 
 
 - **Pastel por región:** 
 
-![Pastel de días por región](figuras/pastel_dias_region.png)
+<p align="center">
+  <img src="figuras/pastel_dias_region.png" width="220">
+</p>
 
 *Figura 5. Distribución porcentual de días registrados por región.*
 
@@ -84,7 +94,9 @@ La Sierra representa el 60 % de los días registrados y la Costa el 40 %. El pas
 
 - **Pastel por sucursal:**
 
-![Pastel de volumen por sucursal](figuras/pastel_volumen_sucursal.png)
+<p align="center">
+  <img src="figuras/pastel_volumen_sucursal.png" width="280">
+</p>
 
 *Figura 6. Participación porcentual de las sucursales en el volumen total de ventas.*
 
@@ -105,15 +117,3 @@ Los programas se encuentran en la carpeta `scripts/` y las doce imágenes genera
 Repositorio: https://github.com/paularomo2006/IDSD422-lab4a-bis-barras-pastel
 
 
-## Checklist antes de entregar
-
-- [x] Las tablas cierran en 280 y 1.0.
-- [x] Los títulos dicen qué se muestra.
-- [x] Los ejes tienen unidades.
-- [x] Las barras arrancan en cero.
-- [x] Las barras de sucursal están ordenadas y son horizontales.
-- [x] El pastel de región tiene una frase de evaluación.
-- [x] El pastel de sucursal tiene un diagnóstico.
-- [x] Cada gráfico tiene 2–3 líneas de interpretación con cifras.
-- [x] El código corre desde la raíz del repositorio.
-- [x] Los gráficos están guardados en `figuras/`.
